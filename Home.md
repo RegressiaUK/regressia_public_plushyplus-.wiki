@@ -2,7 +2,7 @@
 
 Here will be the home for both Hytale and Minecraft infromation.
 
-### Hytale:
+### Hytale
 
 
-### Minecraft:
+### Minecraft
