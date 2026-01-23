@@ -1,3 +1,8 @@
-Welcome to the plushy+ wiki!
+# Welcome to the plushy+ wiki!
 
-More coming soon.
+Here will be the home for both Hytale and Minecraft infromation.
+
+### Hytale:
+
+
+### Minecraft:
